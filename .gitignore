@@ -1,0 +1,14 @@
+# Base générée par l'import PHP
+data/*.db
+data/*.db-wal
+data/*.db-shm
+# CSV d'exemple régénérables (php ingestion/generer_csv_exemple.php)
+data/csv/
+data/logs/
+data/uploads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml

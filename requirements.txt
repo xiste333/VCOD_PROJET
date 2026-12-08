@@ -1,0 +1,7 @@
+# Dépendances Python du tableau de bord (pip install -r requirements.txt).
+# Streamlit >= 1.57 : onglets « paresseux » (st.tabs(..., on_change="rerun") et TabContainer.open).
+streamlit>=1.57
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13

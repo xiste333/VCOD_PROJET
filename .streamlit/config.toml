@@ -1,0 +1,23 @@
+# Configuration Streamlit du tableau de bord (partie interface / frontend).
+# Thème clair cohérent avec frontend/theme.py : mêmes encres, même accent bleu,
+# même palette catégorielle des magasins (ordre fixe validé pour le daltonisme).
+
+[theme]
+base = "light"
+primaryColor = "#1b64be"            # accent (boutons, onglet actif, curseurs)
+backgroundColor = "#f5f6f8"         # fond de page : les cartes blanches ressortent
+secondaryBackgroundColor = "#e9eef5" # champs de saisie
+textColor = "#191919"
+font = "sans-serif"
+baseRadius = "0.6rem"
+borderColor = "#dde2e8"
+showWidgetBorder = true
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef2f7"
+
+[browser]
+# RGPD : aucune statistique d'usage envoyée à Streamlit.
+gatherUsageStats = false
